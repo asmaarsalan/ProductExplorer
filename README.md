@@ -1,78 +1,71 @@
-# Assignment 2 Starter Project
+# 🛍️ Product Explorer
 
-Welcome to the Assignment 2 Starter Project for Android Development! This repository serves as the official GitHub template starter project for students.
+An Android application built with **Kotlin and Jetpack Compose** that allows users to explore products using a REST API, search product listings and manage favorites.
 
-## Project Overview
+## 📱 Project Overview
 
-This starter project is fully configured and ready to build and run in Android Studio. It includes all required libraries and dependencies for networking, local caching, asynchronous programming, UI development, and image loading. 
+Product Explorer was developed as an Android application project to demonstrate API integration, JSON parsing, local database management and modern Android development using MVVM architecture.
 
-**Note:** This is a starter template, not a completed assignment. You must implement the REST API service, JSON response models, local Room database entities, DAOs, database instances, repositories, ViewModels with StateFlow, and Compose screens yourself.
+The application retrieves product information from the DummyJSON API and uses Room for local database functionality.
 
----
+## ✨ Features
 
-## Supported API Choices
+- Browse products retrieved from a REST API.
+- Search for products.
+- Display product information in a Jetpack Compose interface.
+- Manage favorite products.
+- Use Room database for local data storage.
+- Handle loading and error states.
+- Organize application logic using MVVM architecture.
 
-You may choose **one** of the following APIs for your assignment:
-1. **DummyJSON Products API** (`https://dummyjson.com/`)
-2. **Rick and Morty API** (`https://rickandmortyapi.com/api/`)
-3. **PokéAPI** (`https://pokeapi.co/api/v2/`)
+## 🛠️ Technologies Used
 
----
+| Technology | Purpose |
+|---|---|
+| Kotlin | Main programming language |
+| Jetpack Compose | User interface |
+| Retrofit | REST API communication |
+| Gson | JSON parsing |
+| Room Database | Local database |
+| Kotlin Coroutines | Asynchronous operations |
+| StateFlow | Reactive UI state management |
+| ViewModel | UI-related data management |
+| MVVM | Application architecture |
+| Git & GitHub | Version control |
 
-## Required Technologies & Libraries
+## 🌐 API Integration
 
-- **Kotlin** & **Jetpack Compose** (Material 3)
-- **Retrofit** & **Gson Converter** (REST API communication & JSON parsing)
-- **Room** (Local database storage with KSP compilation)
-- **Kotlin Coroutines** & **StateFlow** (Asynchronous programming & reactive UI state)
-- **Navigation Compose** (Screen navigation)
-- **Coil Compose** (Image loading from URLs)
+**DummyJSON Products API**
 
----
+API endpoint: https://dummyjson.com/products
 
-## Getting Started in Android Studio
+The application uses Retrofit to retrieve product data and Gson to parse JSON responses.
 
-1. **Clone or Download** this repository.
-2. **Open Android Studio** and select **Open** (or import project), then choose the project root folder (`Assignment2Template`).
-3. **Sync Gradle**: When prompted, click **Sync Now** to download all required dependencies and configure KSP.
-4. **Run the App**: Connect an Android device or start an emulator and click the **Run** (`▶`) button.
+## 🏗️ Architecture
 
----
+The application follows the MVVM (Model-View-ViewModel) architecture with a Repository layer.
 
-## Package Structure
+- **UI Layer:** Jetpack Compose screens.
+- **ViewModel:** Manages application state using StateFlow.
+- **Repository:** Handles product data operations.
+- **Remote Data Source:** Retrieves product information through Retrofit.
+- **Local Data Source:** Uses Room for database operations.
 
-Your source code is organized into the following package structure under `com.example.assignment2template`:
+## 🚀 Getting Started
 
-```text
-com.example.assignment2template
-│
-├── data
-│   ├── remote
-│   │   ├── api          # Contains RetrofitInstance.kt (Add your API service interface here)
-│   │   └── model        # Add your Retrofit JSON response data classes here
-│   │
-│   ├── local
-│   │   ├── dao          # Add your Room DAO interfaces here
-│   │   ├── entity       # Add your Room Entity data classes here
-│   │   └── database     # Add your Room Database abstract class here
-│   │
-│   └── repository       # Add your Repository classes here
-│
-├── ui
-│   ├── screens          # Add your Compose screens here
-│   ├── components       # Add reusable Compose UI components here
-│   └── theme            # Theme, Color, and Typography definitions (Provided)
-│
-└── viewmodel            # Add your ViewModels with StateFlow here
-```
+1. Clone this repository.
+2. Open the project in Android Studio.
+3. Allow Gradle to synchronize dependencies.
+4. Run the application using an Android emulator or connected Android device.
 
----
+## 🎓 Project Background
 
-## Assignment Instructions & Checklist
+Developed as part of an Android Application Development course project.
 
-- [ ] **API Selection**: Choose one of the 3 supported APIs and update `RetrofitInstance.kt` with the appropriate base URL if needed.
-- [ ] **Network Setup**: Create your Retrofit API interface and data models in `data/remote/`.
-- [ ] **Database Setup**: Create Room Entity classes, DAO interfaces, and the Room database in `data/local/`.
-- [ ] **Repository**: Implement a repository that fetches data from the API and caches/retrieves it from Room.
-- [ ] **ViewModel**: Implement ViewModels exposing `StateFlow` to manage UI state and trigger data loading.
-- [ ] **UI Screens**: Build clean Jetpack Compose screens utilizing Navigation Compose and Coil for displaying images.
+The project provided hands-on experience with REST API integration, database management, Kotlin programming, Jetpack Compose and MVVM architecture.
+
+## 👩‍💻 Developer
+
+**Asma Arsalan**
+
+GitHub: https://github.com/asmaarsalan
