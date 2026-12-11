@@ -64,6 +64,15 @@ Developed as part of an Android Application Development course project.
 
 The project provided hands-on experience with REST API integration, database management, Kotlin programming, Jetpack Compose and MVVM architecture.
 
+## 📸 App Screenshots
+
+| Product Listing | Product Search |
+|---|---|
+| ![Product Listing](Product%20explorer1.png) | ![Product Search](product%20explorer%202.png) |
+
+| Product Details | My Favourites |
+|---|---|
+| ![Product Details](product%20explorer%203.png) | ![My Favourites](product%20explorer%204.png) |
 ## 👩‍💻 Developer
 
 **Asma Arsalan**
